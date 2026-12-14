@@ -1,4 +1,4 @@
-<!-- Synced from vueuse/skills@004812b:skills/vueuse-functions/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
+<!-- Synced from vueuse/skills@1d68392:skills/vueuse-functions/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
 
 # VueUse Functions
 

@@ -1,4 +1,4 @@
-<!-- Synced from victorgarciaesgi/regle@c2668d6:skills/regle-rules/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
+<!-- Synced from victorgarciaesgi/regle@09e2f0f:skills/regle-rules/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
 
 # Regle Rules
 
