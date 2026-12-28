@@ -1,4 +1,4 @@
-<!-- Synced from rolldown/tsdown@3b5f4ee:skills/tsdown/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
+<!-- Synced from rolldown/tsdown@59536d6:skills/tsdown/SKILL.md by scripts/sync.mjs. Edit sources.json, not this file. -->
 
 # tsdown - The Elegant Library Bundler
 
@@ -76,7 +76,7 @@ export default defineConfig({
 |--------|-------|-----------|
 | Entry points | `entry: ['src/*.ts', '!**/*.test.ts']` | [option-entry](tsdown/option-entry.md) |
 | Output formats | `format: ['esm', 'cjs', 'iife', 'umd']` | [option-output-format](tsdown/option-output-format.md) |
-| Output directory | `outDir: 'dist'`, `outExtensions` | [option-output-directory](tsdown/option-output-directory.md) |
+| Output directory | `outDir: 'dist'`, `outExtensions`, `hash` | [option-output-directory](tsdown/option-output-directory.md) |
 | Type declarations | `dts: true`, `dts: { sourcemap, compilerOptions, vue }` | [option-dts](tsdown/option-dts.md) |
 | Target environment | `target: 'es2020'`, `target: 'esnext'` | [option-target](tsdown/option-target.md) |
 | Platform | `platform: 'node'`, `platform: 'browser'` | [option-platform](tsdown/option-platform.md) |
@@ -104,7 +104,7 @@ export default defineConfig({
 | Feature | Usage | Reference |
 |---------|-------|-----------|
 | Shims | `shims: true` - Add ESM/CJS compatibility | [option-shims](tsdown/option-shims.md) |
-| CJS default | `cjsDefault: true` (default) / `false` | [option-cjs-default](tsdown/option-cjs-default.md) |
+| CJS default | `cjsDefault` (deprecated) | [option-cjs-default](tsdown/option-cjs-default.md) |
 | Package exports | `exports: true` - Generate exports field | [option-package-exports](tsdown/option-package-exports.md) |
 | CSS handling | **[experimental]** `css: { ... }` — full pipeline with preprocessors, Lightning CSS, PostCSS, CSS modules, code splitting; requires `@tsdown/css` | [option-css](tsdown/option-css.md) |
 | CSS modules | `css: { modules: { localsConvention: 'camelCase' } }` — scoped class names for `.module.css` files | [option-css](tsdown/option-css.md) |
@@ -123,7 +123,7 @@ export default defineConfig({
 | Vue | SFC support, JSX | [recipe-vue](tsdown/recipe-vue.md) |
 | Solid | SolidJS JSX transform | [recipe-solid](tsdown/recipe-solid.md) |
 | Svelte | Svelte component libraries (source distribution recommended) | [recipe-svelte](tsdown/recipe-svelte.md) |
-| WASM | WebAssembly modules via `rolldown-plugin-wasm` | [recipe-wasm](tsdown/recipe-wasm.md) |
+| WASM | WebAssembly modules via source phase imports or `rolldown-plugin-wasm` | [recipe-wasm](tsdown/recipe-wasm.md) |
 
 ## Common Patterns
 
